@@ -1,0 +1,14 @@
+/build/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+ctp_server
+ctp_client
+logs/
+*.log
+.DS_Store
+.vscode/
+.idea/
+*~
